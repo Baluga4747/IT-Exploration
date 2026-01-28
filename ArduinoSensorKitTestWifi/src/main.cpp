@@ -100,8 +100,8 @@ void sendDataToAPI(float tempF, float tempC, float humidity) {
   // Create JSON payload
   Serial.println("Creating JSON payload...");
   String jsonPayload = "{";
-  jsonPayload += "\"deviceId\":\"Lucas Device\",";
-  jsonPayload += "\"temperature_f\":" + String(tempF, 2) + ",";
+  jsonPayload += "\"deviceId\":\"LW Device 1\",";
+  //jsonPayload += "\"temperature_f\":" + String(tempF, 2) + ",";
   jsonPayload += "\"temperature_c\":" + String(tempC, 2) + ",";
   jsonPayload += "\"humidity\":" + String(humidity, 2);
   jsonPayload += "}";
